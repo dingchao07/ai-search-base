@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 420" width="600" height="420" role="img" aria-label="Brand Mark">
+  <defs>
+    <linearGradient id="ciGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#2248AB"/>
+      <stop offset="100%" stop-color="#0F286E"/>
+    </linearGradient>
+  </defs>
+  <rect x="12" y="12" width="576" height="396" rx="72" fill="url(#ciGrad)"/>
+  <rect x="15" y="15" width="570" height="390" rx="69" fill="none" stroke="rgba(255,255,255,0.19)" stroke-width="4"/>
+  <rect x="116" y="99" width="368" height="46" rx="16" fill="#FFFFFF"/>
+  <rect x="116" y="187" width="294" height="46" rx="16" fill="#FFFFFF"/>
+  <rect x="116" y="275" width="368" height="46" rx="16" fill="#FFFFFF"/>
+</svg>
